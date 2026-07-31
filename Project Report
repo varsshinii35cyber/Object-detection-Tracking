@@ -1,0 +1,151 @@
+# Project Report
+
+## Title
+
+**Object Detection and Tracking Using YOLOv8 and Deep SORT**
+
+## Abstract
+
+Object detection and tracking are essential computer vision tasks used in applications such as surveillance, autonomous vehicles, traffic monitoring, and smart security systems. This project implements a real-time object detection and tracking system using the YOLOv8 deep learning model and the Deep SORT tracking algorithm. OpenCV is used for video processing, where each frame is analyzed to detect objects, draw bounding boxes, and assign unique tracking IDs. The system supports both webcam input and video files, enabling continuous tracking of multiple objects while maintaining their identities across frames.
+
+## Introduction
+
+Object detection identifies and locates objects in an image or video, while object tracking follows detected objects across consecutive frames. Combining these techniques provides accurate real-time monitoring of moving objects.
+
+In this project, YOLOv8 performs object detection by identifying objects and their locations. Deep SORT then tracks these objects across frames and assigns unique IDs to maintain consistent identities.
+
+## Objectives
+
+* Develop a real-time object detection system.
+* Detect multiple objects using a pre-trained YOLOv8 model.
+* Track detected objects using the Deep SORT algorithm.
+* Display bounding boxes, class labels, confidence scores, and tracking IDs.
+* Save the processed video output.
+
+## Software Requirements
+
+* Python 3.9 or later
+* OpenCV
+* Ultralytics YOLOv8
+* Deep SORT Realtime
+* NumPy
+* Google Colab or Visual Studio Code
+
+## Hardware Requirements
+
+* Intel Core i3 or higher processor
+* Minimum 4 GB RAM
+* Webcam (optional)
+* Internet connection (for downloading the YOLO model)
+* Windows/Linux/macOS
+
+## Technologies Used
+
+* Python
+* OpenCV
+* YOLOv8
+* Deep SORT
+* NumPy
+
+## System Architecture
+
+Video Input (Webcam/Video File)
+
+↓
+
+OpenCV Frame Capture
+
+↓
+
+YOLOv8 Object Detection
+
+↓
+
+Bounding Box Extraction
+
+↓
+
+Deep SORT Tracking
+
+↓
+
+Assign Tracking IDs
+
+↓
+
+Display and Save Output Video
+
+## Methodology
+
+1. Capture frames from a webcam or video file using OpenCV.
+2. Pass each frame to the YOLOv8 model.
+3. Detect objects and obtain bounding box coordinates.
+4. Filter detections based on confidence score.
+5. Send detections to the Deep SORT tracker.
+6. Assign a unique tracking ID to each detected object.
+7. Draw bounding boxes and tracking IDs on each frame.
+8. Display the processed video and save the output.
+
+## Algorithm
+
+1. Start the program.
+2. Load the YOLOv8 pre-trained model.
+3. Initialize the Deep SORT tracker.
+4. Read the input video frame.
+5. Detect objects using YOLOv8.
+6. Extract bounding boxes and confidence scores.
+7. Update the tracker with detected objects.
+8. Draw bounding boxes and tracking IDs.
+9. Save and display the processed frame.
+10. Repeat until the video ends.
+11. Stop the program.
+
+## Results
+
+The developed system successfully detects multiple objects in each video frame and tracks them using unique IDs. Bounding boxes are drawn around detected objects, and tracking IDs remain consistent across consecutive frames. The processed output video is saved for later analysis.
+
+## Applications
+
+* Smart surveillance systems
+* Traffic monitoring
+* Autonomous vehicles
+* Security monitoring
+* Retail customer analytics
+* Sports analytics
+* Industrial automation
+
+## Advantages
+
+* High detection accuracy using YOLOv8.
+* Real-time processing capability.
+* Accurate multi-object tracking.
+* Easy integration with OpenCV.
+* Supports both webcam and video files.
+
+## Limitations
+
+* Performance depends on system hardware.
+* Detection accuracy may decrease under poor lighting conditions.
+* Fast-moving or heavily occluded objects may occasionally lose tracking.
+
+## Future Scope
+
+* Vehicle counting system
+* Speed estimation
+* Face recognition integration
+* Intrusion detection
+* Crowd analysis
+* Human activity recognition
+
+## Conclusion
+
+This project demonstrates an efficient real-time object detection and tracking system using YOLOv8 and Deep SORT. The combination of deep learning-based object detection and robust tracking provides accurate identification and continuous tracking of multiple objects. The project can be extended for various real-world applications such as intelligent surveillance, traffic management, and automated monitoring systems.
+
+## References
+
+1. Ultralytics YOLOv8 Documentation: https://docs.ultralytics.com
+2. OpenCV Documentation: https://opencv.org
+3. Deep SORT Realtime GitHub Repository: https://github.com/levan92/deep_sort_realtime
+4. Python Documentation: https://docs.python.org/3
+
+If needed, I can also Prepare this report in IEEE format or convert it into a **Word (.docx)** or **PDF** document suitable for direct submission.
